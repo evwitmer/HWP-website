@@ -16,3 +16,7 @@
 /mantels     /                 301
 /our-work/   /                 301
 /our-work    /                 301
+
+# Blog index
+/blog        /blog.html        301
+/blog/       /blog.html        301
