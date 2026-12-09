@@ -14,7 +14,13 @@
 
   // Mobile menu
   var burger = document.querySelector('.burger');
+  // Open the mobile menu right under the header, wherever the header sits (topbar visible or scrolled away)
+  function placeMenu() {
+    if (header) doc.style.setProperty('--menu-top', Math.max(0, header.getBoundingClientRect().bottom) + 'px');
+  }
+  window.addEventListener('resize', function () { if (document.body.classList.contains('nav-open')) placeMenu(); });
   if (burger) burger.addEventListener('click', function () {
+    placeMenu();
     var open = document.body.classList.toggle('nav-open');
     burger.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
