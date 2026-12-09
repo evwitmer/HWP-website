@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600&family=Big+Shoulders+Display:wght@900&family=JetBrains+Mono:wght@600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;background:#16201b;font-family:Archivo}
+.card{position:relative;width:1200px;height:630px;display:grid;grid-template-columns:1fr 430px}
+.left{position:relative;padding:58px 56px 50px 64px;display:flex;flex-direction:column;color:#fff;
+ background:radial-gradient(120% 90% at 0% 0%,#2b3a33 0%,#16201b 60%)}
+.left::before{content:"";position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 64px)}
+.eyebrow{font-family:"JetBrains Mono";font-weight:600;font-size:19px;letter-spacing:.16em;color:#4cc25c;display:flex;align-items:center;gap:14px;text-transform:uppercase;position:relative}
+.eyebrow::before{content:"";width:34px;height:3px;background:#4cc25c}
+h1{font-family:"Big Shoulders Display";font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin-top:26px;position:relative;font-size:var(--fs,84px)}
+h1 em{font-style:normal;color:#4cc25c}
+.sub{margin-top:20px;font-size:23px;color:#a9b5ae;position:relative;max-width:30ch;line-height:1.35}
+.foot{margin-top:auto;display:flex;align-items:center;gap:20px;position:relative}
+.logo{background:#fff;border-radius:4px;padding:7px 12px;display:flex}
+.logo img{height:58px}
+.url{font-family:"JetBrains Mono";font-weight:600;font-size:17px;letter-spacing:.08em;color:#a9b5ae}
+.right{position:relative;background-size:cover;background-position:var(--pos,center)}
+.right::before{content:"";position:absolute;left:0;top:0;bottom:0;width:12px;background:#1f7a3b}
+.right::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,32,27,.45),rgba(22,32,27,0) 40%)}
+.stamp{position:absolute;right:26px;bottom:28px;z-index:2;font-family:"Big Shoulders Display";font-weight:900;font-size:30px;letter-spacing:.08em;color:#fff;background:#1f7a3b;padding:8px 16px 6px;border-radius:4px;text-transform:uppercase}
+</style></head><body><div class="card">
+<div class="left"><p class="eyebrow">{{EYEBROW}}</p><h1 style="--fs:{{FS}}">{{TITLE}}</h1><p class="sub">{{SUB}}</p>
+<div class="foot"><span class="logo"><img src="../../assets/img/horizon-logo.png"></span><span class="url">HORIZONWOODPRODUCTS.COM/BLOG</span></div></div>
+<div class="right" style="background-image:url({{IMG}});--pos:{{POS}}"><span class="stamp">{{STAMP}}</span></div>
+</div></body></html>
