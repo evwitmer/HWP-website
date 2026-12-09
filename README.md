@@ -22,7 +22,7 @@ Static HTML site, served by a Cloudflare Worker with static assets (`wrangler.js
    /pallets/ -> /pallets.html, /services/ -> /, /about/ -> /#about, /contact/ -> /contact.html,
    /lumber/ -> /dunnage.html, /mantels/ -> /, /our-work/ -> /
 3. Submit sitemap.xml in Google Search Console and update the Google Business Profile address to 1101 Stonebraker Dr, Kendallville, IN 46755 (name, address and phone must match the site exactly).
-4. Confirm product claims flagged for review: plywood/OSB thicknesses, mulch is natural/undyed, scrap-hauling pricing, and any certifications. Heat-treated pallets are confirmed (Dec 2026); confirm whether Horizon can ISPM-15 stamp for export.
+4. Confirm product claims flagged for review: plywood/OSB thicknesses, mulch is natural/undyed, scrap-hauling pricing, and any certifications. Heat-treated pallets are confirmed and state-inspected (Dec 2026); confirm whether Horizon can ISPM-15 stamp for export.
 5. Optional: add "geo" coordinates to the LocalBusiness JSON-LD once confirmed from Google Maps.
 
 ## Hosting (Cloudflare Workers)
